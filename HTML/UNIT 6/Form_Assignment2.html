@@ -1,0 +1,117 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Registration Form</title>
+</head>
+<body>
+    <center>
+        <form>
+        <table border="1" cellpadding="5" cellspacing="1" width="60%">
+            <tr>
+                <th colspan="4"><h2>Registration Form</h2></th>
+            </tr>
+           <tr>
+                <td><label>Student Name</label></td>
+                <td width="25%"><input type="text" id="t1" placeholder="First Name"></td>
+                <td width="25%"><input type="text" placeholder="Middle Name"></td>
+                <td width="25%"><input type="text" placeholder="Last Name"></td>
+            </tr>
+            <tr>
+                <td>Father's Name</td>
+                <td><input type="text" placeholder="Enter your father's Name"></td>
+                 <td>Mother's Name</td>
+                <td><input type="text" placeholder="Enter your Mother's Name"></td>
+            </tr>
+            <tr>
+                <td>Date of Birth</td>
+                <td><input type="date"></td>
+                <td>Gender</td>
+                <td><input type="radio" name="gender" >  Male
+                <input type="radio" name="gender" > Female</td>
+            </tr>
+            <tr>
+                <td>Category</td>
+                <td>
+                    <input type="radio" name="Cat"> Gen
+                    <input type="radio" name="Cat"> OBC
+                    <input type="radio" name="Cat"> SC/ST
+                </td>
+                <td>Handicapped</td>
+                <td>
+                     <input type="radio" name="Handicap"> Yes
+                     <input type="radio" name="Handicap"> No            
+                 </td>
+            </tr>
+            <tr>
+                <td>Ex-Serviceman</td>
+                <td>
+                <input type="radio" name="ExService" > Yes
+                <input type="radio" name="ExService" > No
+                </td>
+                <td>EWS</td>
+                <td>
+                     <input type="radio" name="EWS" > Yes
+                <input type="radio" name="EWS" > No
+                </td>
+            </tr>
+            <tr>
+                <td>Email ID</td>
+                <td><input type="text" ></td>
+                <td>Mobile No.</td>
+                <td><input type="text"></td>
+            </tr>
+            <tr>
+                <td>State</td>
+                <td><select>
+                    <option>
+                        select any one
+                    </option>
+                    <option>
+                        Telangana
+                    </option>
+                    <option>
+                        Andhra Pradhesh
+                    </option>
+                </select></td>
+                <td>City</td>
+                <td><select>
+                    <option>
+                        select any one
+                    </option>
+                    <option>
+                            Hyderabad
+                    </option>
+                    <option>
+                         Vijayawada
+                    </option>
+                    <option>
+                        Kurnool
+                    </option>
+                </select>
+            </td>
+            </tr>
+            <tr>
+                <td>
+                    Upload Photo
+                </td>
+                <td>
+          <input type="file">
+                </td>
+                <td>
+                    Upload Signature
+                </td>
+                <td>
+                    <input type="file">
+                </td>
+            </tr>
+            <tr>
+                <td></td>
+                <td colspan="3" align="center"><input type="Submit" value="Submit"></td>
+            </tr>
+        </table>
+        </form>
+    </center>
+</body>
+</html>
